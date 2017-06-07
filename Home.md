@@ -1,1 +1,3 @@
-Welcome to the learnpedia-web wiki!
+Bem-vindo ao wiki do Learnpedia!!
+
+   
