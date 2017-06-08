@@ -1,4 +1,7 @@
-Para configurar o ambiente web, siga as seguintes etapas:
+## Configuração do ambiente web
+
+Para configurar o ambiente web, siga as seguintes etapas:  
+
 Depedendencias do projeto:
 
 $ sudo apt-get update
