@@ -4,5 +4,5 @@
 
 **Configurações**
 
-* [Configurações de Trabalho](pagina)
-* [Configurações de ambiente](pagina2
+* [Configurações de Trabalho](https://github.com/salgado/learnpedia-web/wiki/Configura%C3%A7%C3%B5es)
+* [Configurações de ambiente](pagina2)
