@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](pagina)
+* [Home](https://github.com/salgado/learnpedia-web/wiki)
 
 **Configurações**
 
