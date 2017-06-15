@@ -14,11 +14,11 @@ Depedendencias do projeto:
 
 * $ bower install - Caso esse comando retorne erro: "/usr/bin/env: node: No such file or directory"
 
-Para rodar o projeto:
+## Para rodar o projeto:
 
 * $ grunt server
 
-Informações úteis:
+## Informações úteis:
 
 Se após executar o comando 'bower install, retornar o erro: "/usr/bin/env: node: No such file or directory", deve-se executar o seguinte comando:
 
