@@ -1,0 +1,1 @@
+Para integrar o chatbot ao projeto, basta incluir o código javascript que foi gerado e enviado ao e-mail do projeto. Para acessar a ferramenta basta entrar no portal do adm no site: https://my.clickdesk.com/login.
