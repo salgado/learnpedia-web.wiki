@@ -1,5 +1,3 @@
-# Configuração do servidor + API:
-
 ### 1. Instale o NodeJs via package manager (Ubuntu) digitando no seu terminal do linux:
 
 	a) curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash
